@@ -4,7 +4,7 @@ Turns English and Hinglish chat messages into sales orders.
 
 ## Setup (Windows, Python 3.10 or newer)
 
-    git clone <your-repo-url>
+    git clone <https://github.com/meetsuthar2006/order-desk.git>
     cd order-desk
     python -m venv .venv
     .venv\Scripts\activate
@@ -23,7 +23,7 @@ prices, applies stock and credit rules and saves to SQLite. Tool calls are logge
 Waiting orders are approved or rejected on the approvals page.
 
 ## LLM choice
-Gemini (model: ____): it has a free tier and supports tool calling.
+Gemini (model:gemini-3.5-flash-lite): it has a free tier and supports tool calling.
 
 ## What does not work yet
 - A size said anywhere in the chat counts, even if it was said for another product.

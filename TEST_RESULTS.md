@@ -1,6 +1,7 @@
 # Test results
 
-Model used: ____   Data reset before each test. Draft confirmed wherever offered.
+Model used: gemini-3.5-flash-lite  
+ Data reset before each test. Draft confirmed wherever offered.
 
 | # | Customer | Messages | Expected | Pass/Fail |
 |---|---|---|---|---|
